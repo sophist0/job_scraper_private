@@ -1,0 +1,10 @@
+.env
+job_results/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.coverage
+.dockerignore

@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  job-searcher:
+    build: .
+    environment:
+      - SERPER_API_KEY=${SERPER_API_KEY}
+    volumes:
+      - ./job_results:/app/job_results
+    # Optional default query if run with no args
+    command: ["Machine Learning Engineer", "--location", "San Francisco"]
